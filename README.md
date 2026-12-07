@@ -2,6 +2,10 @@
 
 # Laravel Rust ConvertKit
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-convertkit?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-convertkit/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-convertkit/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-convertkit/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-convertkit?style=flat-square)](LICENSE.md)
+
 [ConvertKit (Kit)](https://kit.com/) API v3 client for [Laravel for Rust](https://laravel.com/rust): subscribers, forms, sequences, tags and broadcasts.
 
 Rust port of [jeffersongoncalves/laravel-convertkit](https://github.com/jeffersongoncalves/laravel-convertkit). Forms, sequences and tags share one `Lists` resource (`list`, `subscribe`).

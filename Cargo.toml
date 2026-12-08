@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-convertkit"
+name = "jeffersongoncalves-laravel-rust-convertkit"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "ConvertKit (Kit) API v3 client for Laravel for Rust: subscribers,
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-convertkit"
 keywords = ["laravel", "convertkit", "newsletter", "email-marketing", "api-client"]
+
+[lib]
+name = "laravel_rust_convertkit"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }

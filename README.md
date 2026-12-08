@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-convertkit](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-convertkit = "0.1"
+jeffersongoncalves-laravel-rust-convertkit = "0.1"
 ```
 
 ```rust
